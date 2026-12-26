@@ -2,6 +2,9 @@
 
 通过 DeepSeek Search / Fetch API 为 ZCode 提供联网搜索与网页正文抓取，并附带面向 Agent 的使用技能。
 
+
+A zero-dependency MCP plugin that adds web search and page fetch to ZCode through the DeepSeek Search / Fetch API, with a bundled agent skill. Node.js standard library only, stdio JSON-RPC.
+
 ## 功能
 
 - **搜索**：返回标题、URL、短摘要、长摘要、发布时间、站点、权威度与可选正文。
